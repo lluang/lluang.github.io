@@ -35,7 +35,7 @@ Beyond my corporate and academic work, I am an active American Red Cross Disaste
   * Simio Student Simulation Competition (2019)
 * Manuscript evaluation and review
   * Manning Press (2015-Present)
-  * CRC Press (2015, 2019), Manning Press (2015-Present)
+  * CRC Press (2015, 2019)
 
 ## Education
 * **Ph.D. in Industrial Engineering and Management Science**, Northwestern University, 2004

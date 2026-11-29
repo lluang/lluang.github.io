@@ -38,6 +38,10 @@ Set up a Julia 1.13 workspace in /home/louis/learning/julia/juliamath:
 add Symbolics.jl Oscar.jl giac.jl SymJ.jl Sympy.jl packages
 ```
 
+Note: if you are going to try this with Python, you can use the `sympy` and `giacpy` libraries.  You can also use `sage` as a Kernel in VS Code Jupyter Notebook, but I somewhat remember installing SageMath is a bit of a commitment.
+
+For R, you can use the `caracas` package (which is really SymPy). There is an interface to YACAS, but that may not be as solid as these other libraries.  If you are using Clojure you can try `emmy` and `clj-maxima`, but if you are going that route, you know what you are doing.
+
 Gemini than verified that the packages were compiled and installed and also gave me hints on working with several CAS
 
 ```
