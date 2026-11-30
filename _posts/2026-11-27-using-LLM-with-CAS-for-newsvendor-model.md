@@ -157,11 +157,7 @@ Note: I attach the Giac output as that is the most generally accessible as Giac 
 1. LLM is much better with a non-mainstream language.  There are still signs, especially with interfaces to more mainstream languages, it will make errors (e.g. when the Julia call to a C++ or Python library requires adjusting how the function is called).  Note that it helps that Julia libraries are pretty well documented, however the C++ and Python libraries documentation and examples can be found in orders of magnitude more volume.
 2. It was fascinating watching Gemini try to use each CAS idiomatically, especially the little notes for each of my OSCAR files that explain that OSCAR has a different set of capabilities that the LLM will apply. I'm guessing it is because they are well documented (especially the ones that are built on established codes like Giac, Sympy, and the libraries in OSCAR)
 3. Yes, LLM still makes mistakes.  When the mistakes are pointed out (error messages), it figures things out.
-
-Note: if you are going to try this with Python, you can use the SymPy and giacpy libraries.  You can also use SageMath as a Kernel in VS Code Jupyter Notebook, but I somewhat remember installing SageMath is a bit of a commitment.
-
-For R, you can use the caracas package (which is really SymPy). There is an interface to YACAS, but that may not be as solid as these other libraries.
-
+4. Given that I am not an expert user of CAS, the Gen AI is probably equivalent to an advanced user aide, it would take me a long time to replicate this, and certainly not do this with 6 different systems to figure out which one is the best to do a given problem on. Gen AI in this case is a clear enabler in thoughtful mathematical work.
 
 # Appendix: The Newsvendor Model with Normal Demand (Giac.jl Tutorial)
 
