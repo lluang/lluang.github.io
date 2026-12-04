@@ -1,13 +1,4 @@
----
-layout: archive
-title: "CV"
-permalink: /cv/
-author_profile: true
-redirect_from:
-  - /resume
----
-
-{% include base_path %}
+# Louis Luangkesorn — Curriculum Vitae
 
 Education
 ======
@@ -106,8 +97,3 @@ Service
 *	Intel International Science and Engineering Fair (ISEF) Judge - Mathematics, Pittsburgh, 2021 (virtual), 2020 (virtual), 2018.
 * Simio Student Simulation Competition Judge (2019)
 
-
-<div class="cv-download-links">
-  <a href="{{ base_path }}/files/Louis_Luangkeosrn_CV_2026_November.pdf" class="btn btn--primary">Download CV as PDF</a>
-  <a href="{{ base_path }}/_pages/cv.md" class="btn btn--inverse">View Markdown CV</a>
-</div>

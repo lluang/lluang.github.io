@@ -1,6 +1,6 @@
 ---
 title: "Using LLM and CAS and Julia to derive the newsvendor model"
-date: 2026-12-29
+date: 2026-11-27
 permalink: /posts/2026/11/using-LLM-with-CAS-for-newsvendor-model/
 tags:
   - "generative AI"
