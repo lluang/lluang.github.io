@@ -198,39 +198,19 @@ system (in queue plus in service) at time $t$. Because both interarrival
 and service times are memoryless, $\{N(t)\}$ is a birth–death chain with
 constant birth rate $\lambda$ and constant death rate $\mu$:
 
-<div style="display: flex; justify-content: center; margin: 1.25rem 0;">
-<svg width="520" height="115" viewBox="0 0 520 115" xmlns="http://www.w3.org/2000/svg" font-family="serif" font-size="15">
-  <defs>
-    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1f2937"/>
-    </marker>
-  </defs>
-  <!-- States -->
-  <circle cx="55"  cy="58" r="22" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
-  <circle cx="170" cy="58" r="22" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
-  <circle cx="285" cy="58" r="22" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
-  <circle cx="400" cy="58" r="22" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
-  <text x="55"  y="63" text-anchor="middle" font-weight="bold">0</text>
-  <text x="170" y="63" text-anchor="middle" font-weight="bold">1</text>
-  <text x="285" y="63" text-anchor="middle" font-weight="bold">2</text>
-  <text x="400" y="63" text-anchor="middle" font-weight="bold">n</text>
-  <text x="468" y="63" text-anchor="middle" font-size="20">…</text>
-&#10;  <!-- Birth arrows (top) -->
-  <path d="M 75 44 Q 112 18 150 44" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#arrow)"/>
-  <path d="M 190 44 Q 227 18 265 44" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#arrow)"/>
-  <path d="M 305 44 Q 342 18 380 44" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#arrow)"/>
-  <text x="112" y="23" text-anchor="middle" fill="#b91c1c">λ</text>
-  <text x="227" y="23" text-anchor="middle" fill="#b91c1c">λ</text>
-  <text x="342" y="23" text-anchor="middle" fill="#b91c1c">λ</text>
-&#10;  <!-- Death arrows (bottom) -->
-  <path d="M 150 72 Q 112 98 75 72" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#arrow)"/>
-  <path d="M 265 72 Q 227 98 190 72" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#arrow)"/>
-  <path d="M 380 72 Q 342 98 305 72" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#arrow)"/>
-  <text x="112" y="102" text-anchor="middle" fill="#047857">μ</text>
-  <text x="227" y="102" text-anchor="middle" fill="#047857">μ</text>
-  <text x="342" y="102" text-anchor="middle" fill="#047857">μ</text>
-</svg>
-</div>
+``` mermaid
+flowchart LR
+    S0((0)) -->|"λ"| S1((1))
+    S1 -->|"μ"| S0
+    S1 -->|"λ"| S2((2))
+    S2 -->|"μ"| S1
+    S2 -->|"λ"| SD["…"]
+    SD -->|"μ"| S2
+    SD -->|"λ"| Sn((n))
+    Sn -->|"μ"| SD
+    Sn -->|"λ"| SR["…"]
+    SR -->|"μ"| Sn
+```
 
 Let $P_n = \lim_{t \to \infty} \mathbb{P}(N(t) = n)$. Across the cut
 between states $n$ and $n+1$, the flow out of $\{0,\dots,n\}$ must equal
