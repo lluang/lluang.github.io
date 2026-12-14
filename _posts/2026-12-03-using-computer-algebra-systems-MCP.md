@@ -1,6 +1,6 @@
 ---
 title: "Using Computer Algebra Systems as an MCP server for Gen AI"
-date: 2026-12-29
+date: 2026-12-03
 permalink: /posts/2026/12/using-computer-algebra-systems-MCP/
 tags:
   - "generative AI"
